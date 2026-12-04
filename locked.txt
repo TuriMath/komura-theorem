@@ -1,1 +1,4 @@
 # sha256  path. Statements locked after their A<->B PR merged. Lines are only ever added (scripts/gate.py, check 6).
+a1265eb4f4233e9ab198d0b65e64a566e5932320c140c8c082f53ed9435e466c  Theorems/Komura/A.lean
+8a0c6236f141d4885e4bdbeb1c6e6a8eb404dbcccba491e7161d0c19a27a4f07  Theorems/Komura/B.lean
+2e8e7c4fede8c8845569b654ea5661655c8cedaced81401d9fe5e16a96741bd8  Theorems/Komura/Equiv.lean
